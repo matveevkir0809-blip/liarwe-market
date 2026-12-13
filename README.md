@@ -1,4 +1,4 @@
-[Liarwe Market.html](https://github.com/user-attachments/files/36288644/Liarwe.Market.html)
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
